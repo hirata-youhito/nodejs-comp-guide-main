@@ -1,0 +1,28 @@
+http://localhost:8080/api/books
+
+###
+
+http://localhost:8080/api/books/631bcc28e8223018daf09170
+###
+
+DELETE http://localhost:8080/api/books/633471d481d8ae4ba04faaa
+###
+
+POST http://localhost:8080/api/books/
+Content-Type: application/json
+
+{
+    "title": "",
+    "description": "説明欄",
+    "comment": "コメント",
+    "rating": 6
+}
+
+###
+
+PATCH http://localhost:8080/api/books/62d8f9b724c11b22b70bc42b
+Content-Type: application/json
+
+{
+    "rating": 4
+}

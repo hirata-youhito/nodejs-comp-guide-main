@@ -1,0 +1,8 @@
+/* styles.css */
+
+input,
+label,
+button,
+div{
+    font-size: 2rem;
+}
